@@ -1,0 +1,7 @@
+python-dotenv
+cryptography
+httpx
+python-telegram-bot<23,>=22.0
+instagrapi
+playwright
+playwright-stealth==1.0.6
